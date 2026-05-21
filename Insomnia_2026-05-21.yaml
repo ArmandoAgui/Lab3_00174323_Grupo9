@@ -1,0 +1,193 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Lab3
+meta:
+  id: wrk_5eeef85e213e42f189af001e9b807417
+  created: 1779401969504
+  modified: 1779401969504
+  description: ""
+collection:
+  - url: http://localhost:8080/specimens/create
+    name: New Request
+    meta:
+      id: req_20b7bd43479e4e65b0ed5cff72ba0dc8
+      created: 1779401990459
+      modified: 1779402534768
+      isPrivate: false
+      description: ""
+      sortKey: -1779401990459
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Emmanuel",
+          "region": "DEI",
+          "dangerLevel": 666,
+          "isFriendly": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/specimens?page=1&size=5&sortBy=name&sortOrder=asc
+    name: New Request
+    meta:
+      id: req_61ab4c9ae0dc46d0913c85ca5a51dae0
+      created: 1779402089881
+      modified: 1779403012206
+      isPrivate: false
+      description: ""
+      sortKey: -1779402089881
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/specimens/ac5d2b7e-3c4c-4796-a48c-cdff904c9a77
+    name: New Request
+    meta:
+      id: req_36d65f78af7e4a909d4ed2a2db189091
+      created: 1779402213210
+      modified: 1779402566891
+      isPrivate: false
+      description: ""
+      sortKey: -1779402213210
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/specimens/update/8092387b-0aa4-4db7-b3fd-d6162b1d5f84
+    name: New Request
+    meta:
+      id: req_780b22544c184497bb5cd751798bed98
+      created: 1779402251265
+      modified: 1779402302134
+      isPrivate: false
+      description: ""
+      sortKey: -1779402251265
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Blue-Maned Lynel",
+          "region": "Lanayru",
+          "dangerLevel": 9,
+          "isFriendly": true
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/specimens/delete/8092387b-0aa4-4db7-b3fd-d6162b1d5f84
+    name: New Request
+    meta:
+      id: req_76df0977695b4b32998d1e3edf1dc611
+      created: 1779402324787
+      modified: 1779402346853
+      isPrivate: false
+      description: ""
+      sortKey: -1779402324787
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/specimens/create
+    name: New Request
+    meta:
+      id: req_eec6d5bb331146529c92c8e8ee8f61ef
+      created: 1779402377959
+      modified: 1779402392616
+      isPrivate: false
+      description: ""
+      sortKey: -1779402377959
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "",
+          "region": "",
+          "dangerLevel": null,
+          "isFriendly": null
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_6e33b8e0b9d575407e4280f3425c59fdeb715b22
+    created: 1779401969582
+    modified: 1779401969582
+environments:
+  name: Base Environment
+  meta:
+    id: env_6e33b8e0b9d575407e4280f3425c59fdeb715b22
+    created: 1779401969514
+    modified: 1779401969514
+    isPrivate: false
